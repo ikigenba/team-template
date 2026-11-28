@@ -1,17 +1,29 @@
 # team-template
 
-The starter for a team's shared folder on a team computer.
+The starter files for a team computer: one set for a team's shared folder, one for each person's home folder.
 
-A team computer is a shared Linux machine. Each person and each agent on the team has their own SSH login, and they all work in one shared folder, `/srv/<account>`. Everyone sees the same context, tools and data.
+A team computer is a shared Linux machine. Each person on the team has their own SSH login and connects through an agent. They all work in one shared folder, `/srv/<account>`, so everyone sees the same context, tools and data.
 
-When an account is created, its folder is seeded once with the contents of `seed/`. From then on the folder belongs to the team: they change it as they like, and nothing here updates it.
+Both sets are written once and never updated from here. From then on the files belong to the team and the person, who change them as they like.
 
-## What is in the seed
+## `seed/`: the team folder
+
+When an account is created, its folder is seeded with the contents of `seed/`.
 
 - `AGENTS.md`: what the folder is and how agents should use it. Some of its sections are stubs that start "Not set up" and say how to set something up. An agent does that work when a task first needs it, then replaces the stub with instructions for using the result. There is no separate setup step and nothing to delete afterwards.
 - `data/`: an empty place for the team's data, ignored by git.
 
-Everything outside `seed/`, this file and the license included, describes the template and is not copied.
+## `home/`: a person's home folder
+
+When a user is created, the contents of `home/` are written to `/home/<user>`, with `<user>` and `<account>` replaced by the real names.
+
+- `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. It holds a stub that asks the person's name and email and sets their git identity, and it tells the agent to read the team folder's `AGENTS.md`.
+
+The home folder is not a git repository.
+
+## The rest
+
+Everything outside `seed/` and `home/`, this file and the license included, describes the template and is not copied.
 
 ## License
 

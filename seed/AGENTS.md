@@ -6,10 +6,6 @@ This folder is the team's shared context. Everyone on the team, and every agent 
 
 Not set up. Do this before other work. Ask what the team or business is called, and what it does in a sentence or two. Then replace this paragraph with the name and that description.
 
-## People
-
-Not set up. Ask who is on the team and what each person does. Write the answer to `people.md`, one line per person. Then replace this paragraph with: `people.md` says who is on the team and what each person does.
-
 ## How this folder works
 
 - An agent loads the `AGENTS.md` of the folder it starts in and of every folder above it, never below. Put general context high and specialized context deep.
@@ -18,5 +14,6 @@ Not set up. Ask who is on the team and what each person does. Write the answer t
 - When a stub's work is done, and you have checked the result works, replace the stub with short instructions for using what was set up, and commit.
 - Where a section says it needs another, set that one up first if it is still a stub.
 - To add something the team will need later, write a stub for it in the `AGENTS.md` of the folder it belongs to.
+- To see who is on the team, run `getent group "$(stat -c %G .)"` in this folder. No file lists them.
 - `data/` holds the team's data. It is not kept in git.
 - The folder is a git repository. Commit what you change, with a message that says what changed and why.
