@@ -8,8 +8,7 @@ When an account is created, its folder is seeded once with the contents of `seed
 
 ## What is in the seed
 
-- `AGENTS.md`: what the folder is and how agents should use it.
-- `setup.md`: a short walk-through an agent takes the user through the first time. It records the answers in the folder and then removes itself.
+- `AGENTS.md`: what the folder is and how agents should use it. Some of its sections are stubs that start "Not set up" and say how to set something up. An agent does that work when a task first needs it, then replaces the stub with instructions for using the result. There is no separate setup step and nothing to delete afterwards.
 - `data/`: an empty place for the team's data, ignored by git.
 
 Everything outside `seed/`, this file and the license included, describes the template and is not copied.
