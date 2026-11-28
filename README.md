@@ -10,14 +10,14 @@ Both sets are written once and never updated from here. From then on the files b
 
 When an account is created, its folder is seeded with the contents of `seed/`.
 
-- `AGENTS.md`: what the folder is and how agents should use it. Some of its sections are stubs that start "Not set up" and say how to set something up. An agent does that work when a task first needs it, then replaces the stub with instructions for using the result. There is no separate setup step and nothing to delete afterwards.
+- `AGENTS.md`: what the folder is and how agents should use it. A section that says something has not been set up lists the steps to set it up. An agent does that work when a task first needs it, then replaces the section with the result. There is no separate setup step and nothing to delete afterwards.
 - `data/`: an empty place for the team's data, ignored by git.
 
 ## `home/`: a person's home folder
 
 When a user is created, the contents of `home/` are written to `/home/<user>`, with `<user>` and `<account>` replaced by the real names.
 
-- `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. It holds a stub that asks the person's name and email and sets their git identity, and it tells the agent to read the team folder's `AGENTS.md`.
+- `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. Its Setup section has the agent ask the person's name and email and set their git identity, and it tells the agent to read the team folder's `AGENTS.md`.
 
 The home folder is not a git repository.
 

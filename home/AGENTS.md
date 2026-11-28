@@ -2,15 +2,20 @@
 
 This is `<user>`'s home folder on the team computer. `<user>` is on the `<account>` team, whose shared folder is `/srv/<account>`.
 
-## Who you are working for
+## Setup
 
-Not set up. Do this before other work, and before any setup in the team folder. Ask the user for their full name and email. Run `git config --global user.name` and `git config --global user.email` with the answers, and check that both read back. Then replace this paragraph with: You are working for (their full name), (their email).
+Setup has not been done. Do this before any other work, including setup in the team folder:
+
+1. Ask the user for their full name and email.
+2. Set them as the global git identity.
+3. Replace this section with: You are working for <their name>, <their email>.
+
+If no one is there to ask, leave this section and carry on.
 
 ## The team folder
 
 At the start of every session, read `/srv/<account>/AGENTS.md`. Before working in a folder under `/srv/<account>`, read each `AGENTS.md` from `/srv/<account>` down to that folder.
 
-## How this file works
+## This folder
 
-- A section that starts "Not set up" says how to set something up. When the work is done and checked, replace the section with what it tells you to. If no one is there to ask, leave it and carry on.
-- This folder is not a git repository. Nothing here is committed.
+This folder is not a git repository. Nothing here is committed.
