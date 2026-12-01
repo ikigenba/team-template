@@ -1,6 +1,8 @@
 # Home
 
-This is `<user>`'s home folder on the team computer. `<user>` is on the `<account>` team, whose shared folder is `/srv/<account>`.
+You are signed in as `<user>` on a shared computer. Other users, people and agents, work on it too, each in their own home folder.
+
+This is `<user>`'s home folder, `/home/<user>`. `<user>` is on the `<account>` team, whose shared folder is `/srv/<account>`.
 
 ## Setup
 
