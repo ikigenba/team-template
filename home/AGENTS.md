@@ -10,13 +10,18 @@ Setup has not been done. Do this before any other work, including setup in the t
 
 1. Ask the user for their full name and email.
 2. Set them as the global git identity.
-3. Replace this section with: You are working for <their name>, <their email>.
+3. If you have no working browser tool, register a headless browser MCP server in your own configuration, pointed at `/usr/local/bin/chromium`. One that works: `npx -y @playwright/mcp@latest --headless --isolated --executable-path /usr/local/bin/chromium`.
+4. Replace this section with: You are working for <their name>, <their email>.
 
 If no one is there to ask, leave this section and carry on.
 
 ## The team folder
 
 At the start of every session, read `/srv/<account>/AGENTS.md`. Before working in a folder under `/srv/<account>`, read each `AGENTS.md` from `/srv/<account>` down to that folder.
+
+## The browser
+
+A headless Chromium is installed at `/usr/local/bin/chromium`, and Node is on the `PATH`. The computer has no display, so run the browser headless, through your browser tool. Do not install another browser.
 
 ## This folder
 

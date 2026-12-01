@@ -17,7 +17,7 @@ When an account is created, its folder is seeded with the contents of `seed/`.
 
 When a user is created, the contents of `home/` are written to `/home/<user>`, with `<user>` and `<account>` replaced by the real names.
 
-- `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. Its Setup section has the agent ask the person's name and email and set their git identity, and it tells the agent to read the team folder's `AGENTS.md`.
+- `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. Its Setup section has the agent ask the person's name and email and set their git identity; it tells the agent to read the team folder's `AGENTS.md`, and it says where the computer's headless browser is and has the agent register a browser tool for it.
 
 The home folder is not a git repository.
 
