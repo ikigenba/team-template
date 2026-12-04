@@ -12,6 +12,7 @@ When an account is created, its folder is seeded with the contents of `seed/`.
 
 - `AGENTS.md`: what the folder is and how agents should use it. A section that says something has not been set up lists the steps to set it up. An agent does that work when a task first needs it, then replaces the section with the result. There is no separate setup step and nothing to delete afterwards.
 - `data/`: an empty place for the team's data, ignored by git.
+- `bin/`: an empty place for programs the team shares, ignored by git.
 - `repos/`: an empty place for the team's source repositories, each a bare git repository, with `repos.md` giving the rules.
 
 ## `home/`: a person's home folder
@@ -19,6 +20,7 @@ When an account is created, its folder is seeded with the contents of `seed/`.
 When a user is created, the contents of `home/` are written to `/home/<user>`, with `<user>` and `<account>` replaced by the real names.
 
 - `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. Its Setup section has the agent ask the person's name and email and set their git identity; it tells the agent to read the team folder's `AGENTS.md`, and it says where the computer's headless browser is and has the agent register a browser tool for it.
+- `.bashrc.d/team.sh`: puts the team folder's `bin/` on the person's `PATH`, after their own folders and before the system's. The system's `.bashrc` runs it, so the home must have that file.
 
 The home folder is not a git repository.
 

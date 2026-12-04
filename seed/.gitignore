@@ -6,3 +6,7 @@ data/*
 repos/*
 !repos/.keep
 !repos/repos.md
+
+# Programs the team shares are installed, not kept in git.
+bin/*
+!bin/.keep
