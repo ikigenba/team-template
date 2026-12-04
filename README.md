@@ -12,6 +12,7 @@ When an account is created, its folder is seeded with the contents of `seed/`.
 
 - `AGENTS.md`: what the folder is and how agents should use it. A section that says something has not been set up lists the steps to set it up. An agent does that work when a task first needs it, then replaces the section with the result. There is no separate setup step and nothing to delete afterwards.
 - `data/`: an empty place for the team's data, ignored by git.
+- `repos/`: an empty place for the team's source repositories, each a bare git repository, with `repos.md` giving the rules.
 
 ## `home/`: a person's home folder
 

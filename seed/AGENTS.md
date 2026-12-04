@@ -21,4 +21,5 @@ If no one is there to ask, leave this section and carry on.
 - To add something the team will need later, write a section like that for it in the `AGENTS.md` of the folder it belongs to.
 - To see who is on the team, run `getent group "$(stat -c %G .)"` in this folder. No file lists them.
 - `data/` holds the team's data. It is not kept in git.
+- `repos/` holds the team's source repositories. Read `repos/repos.md` before using or adding one.
 - The folder is a git repository. Commit what you change, with a message that says what changed and why.
