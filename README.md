@@ -22,6 +22,8 @@ When a user is created, the contents of `home/` are written to `/home/<user>`, w
 - `AGENTS.md`: the bootstrap. An agent is started in the home folder, so this file is what it loads. Its Setup section has the agent ask the person's name and email and set their git identity; it tells the agent to read the team folder's `AGENTS.md`, and it says where the computer's headless browser is and has the agent register a browser tool for it.
 - `.bashrc.d/team.sh`: puts the team folder's `bin/` on the person's `PATH`, after their own folders and before the system's. The system's `.bashrc` runs it, so the home must have that file.
 
+- `.claude/skills/screenshots/`: a skill that tells an agent where the person's screenshots are, once their own computer copies them to `~/Pictures/Screenshots`.
+
 The home folder is not a git repository.
 
 ## The rest
